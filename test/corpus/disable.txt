@@ -15,4 +15,38 @@ disable='SC1234,SC2345'
 
 (shellcheckrc_file
   (disable_directive
-    (ru)))
+    (rule_id
+      (integer))
+    (rule_id
+      (integer)))
+  (disable_directive
+    (rule_id
+      (integer)))
+  (disable_directive
+    (rule_id
+      (integer)))
+  (disable_directive
+    (rule_id
+      (integer)))
+  (disable_directive
+    (rule_id
+      (integer)))
+  (disable_directive
+    (rule_id
+      (integer))
+    (rule_id_range
+      (rule_id
+        (integer))
+      (rule_id
+        (integer)))
+    (rule_id
+      (integer)))
+  (disable_directive
+    (all))
+  (disable_directive
+    (ERROR)
+    (rule_id
+      (integer))
+    (rule_id
+      (integer)))
+  (ERROR))

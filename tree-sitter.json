@@ -4,19 +4,16 @@
     {
       "name": "shellcheckrc",
       "camelcase": "Shellcheckrc",
-      "title": "Shellcheckrc",
+      "title": "shellcheckrc",
       "scope": "source.shellcheckrc",
-      "file-types": [
-        "shellcheckrc",
-        ".shellcheckrc"
-      ],
+      "file-types": ["shellcheckrc", ".shellcheckrc"],
       "injection-regex": "^shellcheckrc$",
       "class-name": "TreeSitterShellcheckrc"
     }
   ],
   "metadata": {
     "version": "0.1.0",
-    "license": "MIT",
+    "license": "MIT AND MIT-0",
     "description": "tree-sitter grammar for shellcheckrc files",
     "authors": [
       {
@@ -26,16 +23,7 @@
       }
     ],
     "links": {
-      "repository": "https://codeberg.org/kpbaks/tree-sitter-shellcheckrc"
+      "repository": "https://github.com/grammar-grove/tree-sitter-shellcheckrc"
     }
-  },
-  "bindings": {
-    "c": true,
-    "go": true,
-    "node": true,
-    "python": true,
-    "rust": true,
-    "swift": true,
-    "zig": false
   }
 }
